@@ -1,11 +1,11 @@
 BACNET Documentation  - SIVAKARTHICK B
 
 
-The BACNET stands for (Building Automation and Control Network) is an communication protocol that enables the device to communicate with each other.
-It is simply means communication with different device at same time .,for  example let consider a room in a room there are different kinds of devices like (fan,ac,light,etc) if we connect all the device under the same network then it is simple to communicate with it that is made easy with the BACNET.
+The BACNET stands for (Building Automation and Control Network) is an communication protocol that enables the device to communicate with each other.
+It is simply means communication with different device at same time .,for  example let consider a room in a room there are different kinds of devices like (fan,ac,light,etc) if we connect all the device under the same network then it is simple to communicate with it that is made easy with the BACNET.
 
 
-What is inside the BACNET?
+--->What is inside the BACNET?
 
   The BACnet consist of (Devices,object,property)
 
@@ -21,11 +21,11 @@ It consist of present value ,on/off status etc,.
 
 
 Real time examples :
-Shopping mall
-Office Building
-Hospitals 
-Airports
-Industries
+.Shopping mall
+.Office Building
+.Hospitals 
+.Airports
+.Industries
 
 Sensors:
       The sensor play a major roll in the BACnet because the sensor will give some meaningful message from the device for some BACnet communication , the sensor simply means the one that sense something from the environment .
@@ -38,10 +38,10 @@ Sensors example---> Temperature sensor,monitor sensor(For finding movements)
 
 Reading BACnet Data:
  
-To read the data from bacnet we need to use the python modules in my work I have use the BAC0
-To use the BAC0 first we need to import the BAC0 module (import BAC0)
-Then we need to connect with BAC0 as (bacnet=BAC0.connect())
-After the connection we need to discover the available device to work on it we can discover the device as (device=bacnet.whois())),then by using the printing statements we can easily print and see the device available
+.To read the data from bacnet we need to use the python modules in my work I have use the BAC0
+.To use the BAC0 first we need to import the BAC0 module (import BAC0)
+.Then we need to connect with BAC0 as (bacnet=BAC0.connect())
+.After the connection we need to discover the available device to work on it we can discover the device as (device=bacnet.whois())),then by using the printing statements we can easily print and see the device available
 
   Reading:
 
@@ -51,9 +51,9 @@ We can read the value from the device easily by using the read() function in the
 
 Different  types  of  data  values  in  the  bacnet:
  
-Analog Data(continuous value)---> Temperature,humidity,pressure
-Binary Data(on/off,true/false)
-Multi-stateData(low,medium,high/Auto,cool,heat) etc.,,
+.Analog Data(continuous value)---> Temperature,humidity,pressure
+.Binary Data(on/off,true/false)
+.Multi-stateData(low,medium,high/Auto,cool,heat) etc.,,
 
 SSE(Server Sent Events)
 
